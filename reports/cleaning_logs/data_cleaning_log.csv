@@ -1,0 +1,7 @@
+Issue,Action Taken,Records Affected,Reason
+Inconsistent diagnosis formatting,Removed leading/trailing spaces and converted diagnosis codes to uppercase,399943,Standardize diagnosis codes for consistent grouping and analysis
+Date columns stored as text,Converted Admission_Date and Discharge_Date to datetime format,500000,"Enable date-based calculations for LOS, monthly KPIs, and bed occupancy"
+Categorical text formatting,Removed leading and trailing whitespace from categorical columns,0,Ensure consistent categorical values for grouping and analysis
+Missing discharge dates in admission records,Created Missing_Discharge_Flag to identify records with missing discharge dates,4534,Preserve incomplete admission records while identifying them for appropriate KPI treatment
+Potential double GST billing inconsistencies,Created expected billing columns and classified billing records without changing actual billed amounts,60176,Identify potential billing discrepancies while preserving original financial data for investigation
+"Repeated admission records for same patient, hospital, and date",Flagged repeated admission groups for investigation; retained all records,32,No unique encounter ID is available to confirm whether repeated admission records are duplicates
